@@ -73,7 +73,7 @@
             {
                 "name": "HiDPI.app.tar.gz",
                 "url": "https://git.mgang.app/mgang4u/HiDPI-releases/releases/download/v0.5.0/HiDPI.app.tar.gz",
-                "download_count": 6
+                "download_count": 7
             },
             {
                 "name": "HiDPI_0.5.0_aarch64.dmg",
@@ -81,7 +81,7 @@
                 "download_count": 2
             }
         ],
-        "downloads": 8
+        "downloads": 9
     },
     {
         "name": "MgangTerm-releases",
