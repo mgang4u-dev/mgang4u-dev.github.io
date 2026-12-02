@@ -86,23 +86,23 @@
     {
         "name": "MgangTerm-releases",
         "full_name": "mgang4u/MgangTerm-releases",
-        "description": "MgangTerm v1.5.8",
+        "description": "MgangTerm v1.5.9",
         "html_url": "https://git.mgang.app/mgang4u/MgangTerm-releases",
-        "tag_name": "v1.5.8",
-        "published_at": "2026-11-27T08:47:04Z",
+        "tag_name": "v1.5.9",
+        "published_at": "2026-12-02T04:26:30Z",
         "assets": [
             {
-                "name": "MgangTerm-1.5.8.dmg",
-                "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.8/MgangTerm-1.5.8.dmg",
-                "download_count": 1
+                "name": "MgangTerm-1.5.9.dmg",
+                "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.9/MgangTerm-1.5.9.dmg",
+                "download_count": 0
             },
             {
                 "name": "MgangTerm.app.zip",
-                "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.8/MgangTerm.app.zip",
-                "download_count": 7
+                "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.9/MgangTerm.app.zip",
+                "download_count": 0
             }
         ],
-        "downloads": 8
+        "downloads": 0
     },
     {
         "name": "NeckGuard-releases",
