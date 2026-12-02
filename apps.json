@@ -86,19 +86,19 @@
     {
         "name": "MgangTerm-releases",
         "full_name": "mgang4u/MgangTerm-releases",
-        "description": "MgangTerm v1.5.10",
+        "description": "MgangTerm v1.5.11",
         "html_url": "https://git.mgang.app/mgang4u/MgangTerm-releases",
-        "tag_name": "v1.5.10",
-        "published_at": "2026-12-02T04:41:30Z",
+        "tag_name": "v1.5.11",
+        "published_at": "2026-12-02T05:09:39Z",
         "assets": [
             {
-                "name": "MgangTerm-1.5.10.dmg",
-                "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.10/MgangTerm-1.5.10.dmg",
+                "name": "MgangTerm-1.5.11.dmg",
+                "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.11/MgangTerm-1.5.11.dmg",
                 "download_count": 0
             },
             {
                 "name": "MgangTerm.app.zip",
-                "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.10/MgangTerm.app.zip",
+                "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.11/MgangTerm.app.zip",
                 "download_count": 0
             }
         ],
