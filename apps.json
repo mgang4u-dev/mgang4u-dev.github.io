@@ -94,15 +94,15 @@
             {
                 "name": "MgangTerm-1.5.11.dmg",
                 "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.11/MgangTerm-1.5.11.dmg",
-                "download_count": 0
+                "download_count": 1
             },
             {
                 "name": "MgangTerm.app.zip",
                 "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.11/MgangTerm.app.zip",
-                "download_count": 0
+                "download_count": 5
             }
         ],
-        "downloads": 0
+        "downloads": 6
     },
     {
         "name": "NeckGuard-releases",
