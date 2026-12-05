@@ -78,10 +78,10 @@
             {
                 "name": "HiDPI_0.5.0_aarch64.dmg",
                 "url": "https://git.mgang.app/mgang4u/HiDPI-releases/releases/download/v0.5.0/HiDPI_0.5.0_aarch64.dmg",
-                "download_count": 2
+                "download_count": 3
             }
         ],
-        "downloads": 9
+        "downloads": 10
     },
     {
         "name": "MgangTerm-releases",
@@ -94,7 +94,7 @@
             {
                 "name": "MgangTerm-1.5.11.dmg",
                 "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.11/MgangTerm-1.5.11.dmg",
-                "download_count": 1
+                "download_count": 2
             },
             {
                 "name": "MgangTerm.app.zip",
@@ -102,7 +102,7 @@
                 "download_count": 6
             }
         ],
-        "downloads": 7
+        "downloads": 8
     },
     {
         "name": "NeckGuard-releases",
