@@ -167,16 +167,16 @@
         "full_name": "mgang4u/myWorkHour-releases",
         "description": "myWorkHour v1.0.47",
         "html_url": "https://git.mgang.app/mgang4u/myWorkHour-releases",
-        "tag_name": "v1.0.48",
-        "published_at": "2026-11-26T00:57:02Z",
+        "tag_name": "v1.0.49",
+        "published_at": "2026-12-07T00:45:28Z",
         "assets": [
             {
-                "name": "myWorkHour-v1.0.48.zip",
-                "url": "https://git.mgang.app/mgang4u/myWorkHour-releases/releases/download/v1.0.48/myWorkHour-v1.0.48.zip",
-                "download_count": 12
+                "name": "myWorkHour-v1.0.49.zip",
+                "url": "https://git.mgang.app/mgang4u/myWorkHour-releases/releases/download/v1.0.49/myWorkHour-v1.0.49.zip",
+                "download_count": 0
             }
         ],
-        "downloads": 12
+        "downloads": 0
     },
     {
         "name": "workAssist-releases",
