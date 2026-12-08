@@ -128,23 +128,23 @@
     {
         "name": "SecureKM-releases",
         "full_name": "mgang4u/SecureKM-releases",
-        "description": "SecureKM v1.1.2",
+        "description": "SecureKM v1.1.3",
         "html_url": "https://git.mgang.app/mgang4u/SecureKM-releases",
-        "tag_name": "v1.1.2",
-        "published_at": "2026-12-08T02:49:55Z",
+        "tag_name": "v1.1.3",
+        "published_at": "2026-12-08T06:47:01Z",
         "assets": [
             {
                 "name": "SecureKM.app.tar.gz",
-                "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.2/SecureKM.app.tar.gz",
-                "download_count": 2
+                "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.3/SecureKM.app.tar.gz",
+                "download_count": 0
             },
             {
-                "name": "SecureKM_1.1.2_aarch64.dmg",
-                "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.2/SecureKM_1.1.2_aarch64.dmg",
-                "download_count": 1
+                "name": "SecureKM_1.1.3_aarch64.dmg",
+                "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.3/SecureKM_1.1.3_aarch64.dmg",
+                "download_count": 0
             }
         ],
-        "downloads": 3
+        "downloads": 0
     },
     {
         "name": "erpAssist-releases",
