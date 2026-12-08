@@ -128,19 +128,19 @@
     {
         "name": "SecureKM-releases",
         "full_name": "mgang4u/SecureKM-releases",
-        "description": "SecureKM v1.1.3",
+        "description": "SecureKM v1.1.4",
         "html_url": "https://git.mgang.app/mgang4u/SecureKM-releases",
-        "tag_name": "v1.1.3",
-        "published_at": "2026-12-08T06:47:01Z",
+        "tag_name": "v1.1.4",
+        "published_at": "2026-12-08T07:17:39Z",
         "assets": [
             {
                 "name": "SecureKM.app.tar.gz",
-                "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.3/SecureKM.app.tar.gz",
+                "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.4/SecureKM.app.tar.gz",
                 "download_count": 0
             },
             {
-                "name": "SecureKM_1.1.3_aarch64.dmg",
-                "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.3/SecureKM_1.1.3_aarch64.dmg",
+                "name": "SecureKM_1.1.4_aarch64.dmg",
+                "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.4/SecureKM_1.1.4_aarch64.dmg",
                 "download_count": 0
             }
         ],
