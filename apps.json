@@ -136,15 +136,15 @@
             {
                 "name": "SecureKM.app.tar.gz",
                 "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.2/SecureKM.app.tar.gz",
-                "download_count": 0
+                "download_count": 2
             },
             {
                 "name": "SecureKM_1.1.2_aarch64.dmg",
                 "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.2/SecureKM_1.1.2_aarch64.dmg",
-                "download_count": 0
+                "download_count": 1
             }
         ],
-        "downloads": 0
+        "downloads": 3
     },
     {
         "name": "erpAssist-releases",
