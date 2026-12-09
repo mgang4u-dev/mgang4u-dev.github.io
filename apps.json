@@ -94,15 +94,15 @@
             {
                 "name": "MgangTerm-1.5.15.dmg",
                 "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.15/MgangTerm-1.5.15.dmg",
-                "download_count": 0
+                "download_count": 1
             },
             {
                 "name": "MgangTerm.app.zip",
                 "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.15/MgangTerm.app.zip",
-                "download_count": 0
+                "download_count": 2
             }
         ],
-        "downloads": 0
+        "downloads": 3
     },
     {
         "name": "NeckGuard-releases",
@@ -136,15 +136,15 @@
             {
                 "name": "SecureKM.app.tar.gz",
                 "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.5/SecureKM.app.tar.gz",
-                "download_count": 0
+                "download_count": 3
             },
             {
                 "name": "SecureKM_1.1.5_aarch64.dmg",
                 "url": "https://git.mgang.app/mgang4u/SecureKM-releases/releases/download/v1.1.5/SecureKM_1.1.5_aarch64.dmg",
-                "download_count": 0
+                "download_count": 1
             }
         ],
-        "downloads": 0
+        "downloads": 4
     },
     {
         "name": "erpAssist-releases",
