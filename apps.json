@@ -86,19 +86,19 @@
     {
         "name": "MgangHop-releases",
         "full_name": "mgang4u/MgangHop-releases",
-        "description": "MgangHop v0.1.2",
+        "description": "MgangHop v0.1.3",
         "html_url": "https://git.mgang.app/mgang4u/MgangHop-releases",
-        "tag_name": "v0.1.2",
-        "published_at": "2026-12-16T03:48:04Z",
+        "tag_name": "v0.1.3",
+        "published_at": "2026-12-16T04:00:24Z",
         "assets": [
             {
                 "name": "MgangHop.app.tar.gz",
-                "url": "https://git.mgang.app/mgang4u/MgangHop-releases/releases/download/v0.1.2/MgangHop.app.tar.gz",
+                "url": "https://git.mgang.app/mgang4u/MgangHop-releases/releases/download/v0.1.3/MgangHop.app.tar.gz",
                 "download_count": 0
             },
             {
-                "name": "MgangHop_0.1.2_universal.dmg",
-                "url": "https://git.mgang.app/mgang4u/MgangHop-releases/releases/download/v0.1.2/MgangHop_0.1.2_universal.dmg",
+                "name": "MgangHop_0.1.3_universal.dmg",
+                "url": "https://git.mgang.app/mgang4u/MgangHop-releases/releases/download/v0.1.3/MgangHop_0.1.3_universal.dmg",
                 "download_count": 0
             }
         ],
