@@ -99,10 +99,10 @@
             {
                 "name": "MgangHop_0.1.8_universal.dmg",
                 "url": "https://git.mgang.app/mgang4u/MgangHop-releases/releases/download/v0.1.8/MgangHop_0.1.8_universal.dmg",
-                "download_count": 0
+                "download_count": 1
             }
         ],
-        "downloads": 3
+        "downloads": 4
     },
     {
         "name": "MgangTerm-releases",
@@ -115,7 +115,7 @@
             {
                 "name": "MgangTerm-1.5.21.dmg",
                 "url": "https://git.mgang.app/mgang4u/MgangTerm-releases/releases/download/v1.5.21/MgangTerm-1.5.21.dmg",
-                "download_count": 0
+                "download_count": 1
             },
             {
                 "name": "MgangTerm.app.zip",
@@ -123,7 +123,7 @@
                 "download_count": 3
             }
         ],
-        "downloads": 3
+        "downloads": 4
     },
     {
         "name": "NeckGuard-releases",
