@@ -94,15 +94,15 @@
             {
                 "name": "MgangHop.app.tar.gz",
                 "url": "https://git.mgang.app/mgang4u/MgangHop-releases/releases/download/v0.1.9/MgangHop.app.tar.gz",
-                "download_count": 0
+                "download_count": 4
             },
             {
                 "name": "MgangHop_0.1.9_universal.dmg",
                 "url": "https://git.mgang.app/mgang4u/MgangHop-releases/releases/download/v0.1.9/MgangHop_0.1.9_universal.dmg",
-                "download_count": 0
+                "download_count": 1
             }
         ],
-        "downloads": 0
+        "downloads": 5
     },
     {
         "name": "MgangTerm-releases",
